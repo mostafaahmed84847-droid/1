@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="top-right">
+      <button id="modeToggle">Dark Mode</button>
+      <button id="langToggle">AR</button>
+    </div>
+
+    <header class="header">
+      <h1 class="fade-in" data-key="title">Vortex Screen</h1>
+      <p class="fade-in" data-key="subtitle">
+Experience clarity like never before
+</p>
+      <a href="#order" class="order-btn fade-in" data-key="order">
+Order a screen
+</a>
+    </header>
+
+    <section class="grid-two fade-in">
+      <div class="card">
+        <h2 data-key="about">About us</h2>
+
+        <p data-key="aboutText">
+          We provide high-quality screens designed for gaming, work, and everyday use. 
+          Our goal is to offer reliable products that combine performance, durability, and modern design.
+          We carefully choose the screens we display to make sure our customers get the best viewing experience.
+          We focus on quality, fair prices, and customer satisfaction. Whether you are upgrading your setup or 
+          looking for the right screen for your workspace, we aim to help you find the perfect option.
+        </p>
+      </div>
+
+      <div class="card">
+      <h2 data-key="features">Features</h2>
+
+      <ul class="skills-list">
+        <li data-key="fastDelivery">✔ Fast delivery</li>
+        <li data-key="allRegions">✔ Delivery to all regions of the KSA</li>
+        <li data-key="cheapDelivery">✔ Cheap delivery</li>
+        <li data-key="highQuality">✔ High quality</li>
+      </ul>
+      </div>
+    </section>
+
+    <section class="projects fade-in">
+      <h2 data-key="products">Our product</h2>
+      <div id="projectsGrid" class="grid-three"></div>
+    </section>
+
+    <section id="order" class="card fade-in order-section">
+      <h2 data-key="orderTitle">Order Your screen</h2>
+      <p data-key="orderDesc">
+Ready to have quality and clarity and low price ? Order now.
+</p>
+
+      <div class="order-buttons">
+        <a href="https://wa.me/966564889763" target="_blank" class="order-btn whatsapp">
+          Order via WhatsApp
+        </a>
+        <a href="https://haraj.com.sa/@id23076245_572828ze?ref=o" target="_blank" class="order-btn haraj">
+          Order via Haraj
+        </a>
+        </a>
+        <a href="mailto:Vortexscreen96@gmail.com" class="order-btn outline">
+          Order by Email
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 vortex store — All Rights Reserved
+    </footer>
+
+  </div>
+
+  <div id="modal" class="modal hidden" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modalTitle"></h3>
+        <button class="close-btn" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+
+  <div class="image-viewer">
+    <button class="nav-btn left" onclick="prevImg()">‹</button>
+    
+    <img id="modalImg" />
+
+    <button class="nav-btn right" onclick="nextImg()">›</button>
+  </div>
+
+  <p id="modalDesc"></p>
+        <div class="modal-order-links">
+          <a id="modalWhatsApp" href="#" target="_blank" class="order-btn whatsapp">WhatsApp</a>
+          <a href="https://haraj.com.sa/@id23076245_572828ze/?ref=o/" target="_blank" class="order-btn haraj">Haraj</a>
+          <a id="modalEmail" href="#" class="order-btn outline">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
